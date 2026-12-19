@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ShenSeanChen](https://github.com/ShenSeanChen) in [ShenSeanChen/launch-mvp-stripe-nextjs-supabase](https://github.com/ShenSeanChen/launch-mvp-stripe-nextjs-supabase).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Next.js + Stripe + Supabase Production-Ready Template
 
 A production-ready Next.js template featuring authentication, dark mode support, Stripe integration, **automated email workflows with Resend**, and a clean, modern UI. Built with TypeScript and Tailwind CSS.
